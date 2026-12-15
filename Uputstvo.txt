@@ -1,0 +1,112 @@
+﻿SOFRINO    /    Trpeza
+120 nedeljnih menija, slavski jelovnici i večere za goste
+14. decembar 2026.
+
+KAKO DA OTVORIŠ SOFRINO
+
+1. Raspakuj ceo ZIP u nov folder. Na Windowsu klikni desnim tasterom
+   na ZIP i izaberi „Izdvoji sve“ (Extract All).
+2. U raspakovanom folderu otvori Sofrino.html u pregledaču Chrome ili Edge.
+   Folder Video ostavi uz taj fajl da bi se filmovi prikazivali.
+3. Za pregled menija, pretragu ulica, probnu kupovinu, kuvanje i preuzimanje
+   PDF kuvara možeš da koristiš sajt bez interneta. Veza ti je potrebna
+   za spoljne izvore, prodavnicu i društvene mreže.
+
+TVOJA NEDELJA
+
+• Za probni nalog izaberi „Popuni primer“ ili unesi izmišljene podatke.
+  Izaberi grad, počni da kucaš ulicu i potvrdi predlog sa odgovarajućim
+  naseljem. Dodaj broj kuće i telefon. Napomena za dostavu je opciona.
+• Na profilu podesi broj odraslih i dece. Pri obračunu ručka polazimo od
+  pola porcije za dete. Cene zavise i od veličine pakovanja. Ako promeniš
+  broj ukućana, proveri nove količine. Stare porudžbine ostaju sačuvane.
+• Otvori „Meniji“ i izaberi nedelju. Među 120 kombinacija je i 20 novih,
+  od kojih je deset posnih, tri morske i sedam domaćinskih. Za post na
+  vodi proveri sastav jela, jer oznaka „Posno“ obuhvata i jela na ulju.
+• Svaki osnovni meni ima sedam ručkova. Uz njih možeš da označiš jedan
+  ili više dodataka. U odeljku „Pogledaj sve dodatke“ uporedi predloge.
+
+  Salata svakog dana    Sedam različitih salata za sve ukućane.
+  Voće svakog dana      Sedam voćnih užina po osobi, uključujući decu.
+  Nedeljni kolač        Izaberi jedan kolač koji praviš za celu nedelju.
+                        U kuvaru proveri kako da sačuvaš porcije.
+
+  Za dvoje odraslih i dvoje dece voćni dodatak obuhvata 28 užina.
+  Ako želiš sedam ručkova bez dodataka, ostavi sva tri polja prazna.
+
+SPISAK ZA KUPOVINU
+
+• Otvori „Spisak za kupovinu“. Klik na naziv prikazuje raspodelu po
+  jelima, a klik na cenu otvara obračun i vezu do izvora.
+• U zbir ulaze stavke sa kartice „U korpi“. Klikni na količinu da bi
+  promenio broj pakovanja ili komada. Uporedi ga s potrebnom količinom.
+• Izaberi „Već imam“ i namirnica prelazi u „U ostavi“. Tu su na početku
+  i osnovne zalihe poput ulja i začina. Proveri šta ti zaista nedostaje.
+• Ikonica kante premešta stavku u „Izostavljeno“. U oba odeljka možeš
+  da izabereš „Vrati u korpu“. Iznos prati svaku promenu. Izaberi
+  „Vrati početni spisak“ ako želiš da kreneš od predloženih količina.
+• Izmena kupovine ne menja recept i njegove alergene. Ako izostaviš
+  namirnicu, obezbedi potrebnu količinu kod kuće pre pripreme jela.
+• Pomoću „Kopiraj“ ili „Preuzmi“ sačuvaj spisak sa otvorene kartice.
+
+POSEBNE PRILIKE
+
+Na početnoj strani ili u odeljku „Meniji“ pronađi „Posebne prilike“.
+Za ove jelovnike zasebno zadaješ broj osoba. Uračunaj i domaćine.
+
+• Slavski jelovnik. Izaberi slavu i godinu. Za 75 slava i praznika
+  od 2026. do 2028. Sofrino predlaže odgovarajuću trpezu. Za svaku vrstu
+  trpeze postoje dva predloga. Izaberi između njih i proveri spisak.
+  Svaka varijanta ima dvanaest stavki, uključujući slavski kolač i žito.
+  Za posebna pravila posta posavetuj se sa svojim sveštenikom.
+• Stižu gosti. Izaberi jednu od osam večera sa po šest jela i prilagodi
+  broj osoba. Promeniće se potrebne količine i iznos korpe.
+
+Redosled posluženja, izbor dodataka i alergene proveri pre potvrde.
+Ako se neki predlog ne uklapa u tvoj izbor alergena, proveri koje su
+druge varijante dostupne.
+
+OD KORPE DO KUVANJA
+
+• Izaberi „Nastavi u korpu“. Proveri podatke za dostavu i iznos kupovine.
+  Za dostavu se u ovom modelu računa najmanje 3.500 RSD dostupne robe.
+  Ako je potrebno, dopuni korpu namirnicama koje ćeš koristiti.
+• Izaberi termin i plaćanje gotovinom ili karticom pri preuzimanju.
+  Potvrdi probnu porudžbinu. Nema stvarne naplate, dostave ili donacije.
+• Otvori obaveštenje ili „Porudžbine“. „Pripremi jelo“ vodi kroz korake
+  pripreme. Izaberi „Preuzmi PDF“ ako želiš kuvar na svom računaru.
+• Prati omiljene autore u odeljku „Gastro zvezde“. Opcija „Isprobaj
+  objavu“ šalje probno obaveštenje profilima koji prate autora u istoj
+  lokalnoj kopiji sajta.
+
+KAKO DA PROVERIŠ CENE I IZVORE
+
+Izvori/Obracun.html    Izaberi nedeljni meni i broj ukućana. Prikazuje
+                       osnovnu procenu pre dodataka i izmena spiska.
+Izvori/Izvori.html     Poreklo jela, kalendar, pakovanja, primeri cena,
+                       dodatni artikli i izvori za imenik ulica.
+
+Iznosi su procene prema javnim pregledima cena i ponudama IDEA Marketa.
+Pojedine cene potiču sa Wolta i mogu da se razlikuju od cena u IDEA Online
+prodavnici. U ovom modelu nema doplate za planiranje, recepte ili dostavu.
+Stvarni iznos zavisi od adrese, raspoloživosti, popusta i izmerene mase.
+Termin i zalihe nisu rezervisani. Probna porudžbina ostaje na uređaju.
+
+Nutritivne vrednosti su okvirne. Pre pripreme proveri deklaracije svih
+namirnica, uključujući one iz ostave, moguće tragove alergena, rok trajanja
+i uslove čuvanja. Filter je pomoć pri izboru jela.
+
+O PRIKAZIMA I ČUVANJU PODATAKA
+
+Folder Video sadrži 72 filma za ručkove. Svako jelo traje osam sekundi.
+Filmovi su montirani od obrađenih i uvećanih generisanih fotografija.
+Izlazni format je 3840 × 2160, 25 kadrova u sekundi. Oštrina pojedinačnih
+kadrova zavisi od izvorne fotografije. Ako pregledač ne može da reprodukuje
+film, sajt može da prikaže fotografije iz istih scena.
+
+Imenik ima 7.883 kombinacije ulica i naselja ili opština u Beogradu i Novom
+Sadu. Ne potvrđuje kućne brojeve i zone dostave. Za demo koristi izmišljene
+podatke. Lozinka se ne proverava i ne čuva. Profil, adresa, telefon i
+porudžbine ostaju u pregledaču ako on to dozvoljava. Za nastavak koristi
+isti pregledač i isti fajl na istom mestu. Brisanjem podataka pregledača
+možeš izgubiti sačuvani napredak.

@@ -1,0 +1,1626 @@
+{
+  "datumPregleda": "2026-12-14",
+  "trgovac": "IDEA",
+  "prodavnica": "https://online.idea.rs/",
+  "usloviProdavnice": "https://www.idea.rs/Uslovi-i-pravila",
+  "dostupnost": "https://www.idea.rs/Usluge-kupcima/Cesto-postavljana-pitanja",
+  "napomene": [
+    "Za osnovne korpe koristimo javne preglede cena za lanac IDEA od 14. decembra 2026. Dve cene pakovanja piletine sa Wolta služe za poređenje. Privremene popuste ne uračunavamo.",
+    "Spisak ne predstavlja potvrdu asortimana IDEA Online za konkretnu adresu. Raspoloživost, stvarna masa i iznos na dan isporuke mogu da se razlikuju. Izvor i napomena dati su za svaki artikal.",
+    "Za dostavu u Beogradu i Novom Sadu primenjen je prag od 3.500 RSD. Prema uslovima prodavnice računa se vrednost dostupne robe nakon popusta. Probna porudžbina ne rezerviše robu ni termin.",
+    "Za robu na meru cena je po kilogramu. Radi lakšeg planiranja koristimo procenjenu masu po komadu ili kriški u gramima. Kod konzervi procenjujemo masu oceđenog sadržaja. Merodavna je deklaracija.",
+    "U cenu ulaze stavke sa kartice „U korpi“. Osnovne zalihe su na početku u ostavi. Možeš da ih dodaš u kupovinu. Računamo cele komade i pakovanja, a za robu na meru procenjujemo ukupnu masu svakog artikla i zaokružujemo iznos na dve decimale.",
+    "Za proveru alergena, uključujući moguće tragove, pre kuvanja pročitaj deklaraciju na svakom isporučenom pakovanju."
+  ],
+  "artikli": [
+    {
+      "artikal": "Pileći karabatak bez kosti i kože Perutnina Ptuj",
+      "osnova": "poređenje",
+      "kanal": "IDEA Market na Woltu",
+      "izvor": "https://wolt.com/sr/srb/belgrade/venue/idea-market/items/piletina-i-curetina-33",
+      "mera": "480 g",
+      "cenaRSD": 419.99,
+      "napomena": "Uporedna cena iz ponude IDEA Marketa na Woltu. Pakovanje nije korišćeno u obračunu korpi.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Otkošteni pileći batak i karabatak, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pileci-batak-i-karabat-bk-mm",
+      "mera": "kg",
+      "cenaRSD": 599.99,
+      "procenaPoKomadu": 200,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. U pitanju je otkošteni batak sa karabatakom na meru. Procena po komadu je 200 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Pileći mini file Perutnina Ptuj",
+      "osnova": "poređenje",
+      "kanal": "IDEA Market na Woltu",
+      "izvor": "https://wolt.com/sr/srb/belgrade/venue/idea-market/items/piletina-i-curetina-33",
+      "mera": "480 g",
+      "cenaRSD": 499.99,
+      "napomena": "Uporedna cena iz ponude IDEA Marketa na Woltu. Pakovanje nije korišćeno u obračunu korpi.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Pileći file, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pileci-file-m",
+      "mera": "kg",
+      "cenaRSD": 829.99,
+      "procenaPoKomadu": 160,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Isti iznos po kilogramu navodi i IDEA Market na Woltu. Procena po komadu je 160 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Usitnjena junetina Angus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/usitnjeno-meso-junece-angus-400-g",
+      "mera": "400 g",
+      "cenaRSD": 556.87,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Fileti pacifičkog lososa Ocean, zamrznuti",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/losos-pacificki-fileti-450-g-ocean",
+      "mera": "450 g",
+      "cenaRSD": 679.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 13. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Svež file lososa Bio Fish, odrezak",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/losos-filet-na-ledu-bio-fish",
+      "mera": "kg",
+      "cenaRSD": 2999.99,
+      "procenaPoKomadu": 150,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Nije uračunat privremeni popust do 20. decembra. Procena po komadu je 150 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Juneće meso za gulaš K Plus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/jun-meso-za-gulas-400-g-k-plus",
+      "mera": "400 g",
+      "cenaRSD": 594.92,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Za ovo pakovanje uzeta je oznaka proizvođača iz pregleda cenovnika.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Dimljena slanina Deliso u listićima",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/slanina-dimljena-slajs-100-g-deliso",
+      "mera": "100 g",
+      "cenaRSD": 149.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Očišćena pastrmka Bio Fish, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pastmrka-ocisc-cela-na-ledu-biofish",
+      "mera": "kg",
+      "cenaRSD": 1149.99,
+      "procenaPoKomadu": 250,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Nije uračunat privremeni popust do 20. decembra. Procena po komadu je 250 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Juneća šnicla od buta Angus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/snicla-od-buta-junece-angus-400-g",
+      "mera": "400 g",
+      "cenaRSD": 763.12,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Oprani beli krompir, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/krompir-beli-opran-povrce",
+      "mera": "kg",
+      "cenaRSD": 129.99,
+      "procenaPoKomadu": 150,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 150 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Čeri paradajz",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/paradajz-cherry-250-g",
+      "mera": "250 g",
+      "cenaRSD": 169.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Čeri paradajz",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/paradajz-cherry-500-g",
+      "mera": "500 g",
+      "cenaRSD": 299.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Crni luk, glavica",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/luk-crni",
+      "mera": "kg",
+      "cenaRSD": 69.99,
+      "procenaPoKomadu": 100,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 100 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Beli luk, glavica",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/luk-beli",
+      "mera": "kg",
+      "cenaRSD": 449.99,
+      "procenaPoKomadu": 40,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 40 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Šargarepa, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sargarepa",
+      "mera": "kg",
+      "cenaRSD": 89.99,
+      "procenaPoKomadu": 80,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 80 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Šargarepa",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sargarepa-500-g",
+      "mera": "500 g",
+      "cenaRSD": 69.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Privremeni popust nije uračunat.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Limun, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/limun",
+      "mera": "kg",
+      "cenaRSD": 169.99,
+      "procenaPoKomadu": 100,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Nije uračunat privremeni popust do 16. decembra. Procena po komadu je 100 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Crvena paprika, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/paprika-crvena",
+      "mera": "kg",
+      "cenaRSD": 249.99,
+      "procenaPoKomadu": 100,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 100 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Svež kupus Minute",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kupus-200-g-minute",
+      "mera": "200 g",
+      "cenaRSD": 119.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Domaći paradajz, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/paradajz-domaci",
+      "mera": "kg",
+      "cenaRSD": 179.99,
+      "procenaPoKomadu": 125,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 125 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Ajsberg salata Minute",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/iceberg-salata-200-g-minute",
+      "mera": "200 g",
+      "cenaRSD": 159.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Sveža blitva Bio Zone",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/bio-blitva-100-g-bio-zone",
+      "mera": "100 g",
+      "cenaRSD": 239.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Sveža blitva",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/blitva-250-g",
+      "mera": "250 g",
+      "cenaRSD": 119.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 13. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Beli šampinjoni",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sampinjoni-beli-200-g",
+      "mera": "200 g",
+      "cenaRSD": 129.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Beli šampinjoni",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sampinjoni-beli-400-g",
+      "mera": "400 g",
+      "cenaRSD": 199.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Avokado",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/avokado-komad-voce",
+      "mera": "1 kom",
+      "cenaRSD": 169.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Nije uračunat privremeni popust do 16. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Krastavac, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/krastavac-kom",
+      "mera": "komad",
+      "cenaRSD": 119.99,
+      "procenaPoKomadu": 200,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Ljubičasti luk, mala glavica",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/luk-ljubicasti",
+      "mera": "kg",
+      "cenaRSD": 99.99,
+      "procenaPoKomadu": 60,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 60 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Zelena tikvica, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/tikvica-zelena",
+      "mera": "kg",
+      "cenaRSD": 299.99,
+      "procenaPoKomadu": 240,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 240 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Plavi patlidžan, komad",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/patlidzan-plavi",
+      "mera": "kg",
+      "cenaRSD": 249.99,
+      "procenaPoKomadu": 300,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Procena po komadu je 300 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Sečena bundeva, kriška",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/bundeva-secena",
+      "mera": "kg",
+      "cenaRSD": 139.99,
+      "procenaPoKomadu": 250,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026. Težina kriške nije unapred određena. Procena po komadu je 250 g. Prodaje se na meru.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Svež peršun Minute",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/persun-20-g-minute",
+      "mera": "20 g",
+      "cenaRSD": 99.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Svež bosiljak Minute",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/bosiljak-20-g-minute",
+      "mera": "20 g",
+      "cenaRSD": 99.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Brokoli Polar Food, zamrznut",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/smrznuto-povrce-brokoli-polar-food-400-g",
+      "mera": "400 g",
+      "cenaRSD": 229.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Spanać Friglo u briketima",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/spanac-u-briketima-400-g-friglo",
+      "mera": "400 g",
+      "cenaRSD": 159.5,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Smrznuti grašak Frikom",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/frikom-smrznuti-grasak-400-g",
+      "mera": "400 g",
+      "cenaRSD": 169.99,
+      "napomena": "Redovna cena za lanac IDEA prema pregledu od 14. 12. 2026.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Zanetti Grana Padano",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-grana-padano-zanetti-50-g",
+      "mera": "50 g",
+      "cenaRSD": 219.99,
+      "napomena": "Cenovnik za IDEA od 14. decembra navodi 219,99 dinara za pakovanje od 50 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Zanetti Grana Padano",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-zanetti-grana-padano-32-mlecne-masti-200-g",
+      "mera": "200 g",
+      "cenaRSD": 929.99,
+      "napomena": "Redovna cena za 200 g je 929,99 dinara. Promotivna cena od 849,99 dinara nije osnova za dugoročni obračun.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mleko Moja Kravica D3 3,2%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/mleko-dugotrajno-d3-moja-kravica-3-2-250-ml",
+      "mera": "250 ml",
+      "cenaRSD": 69.99,
+      "napomena": "Poređenje cena za 14. decembar potvrđuje 69,99 dinara u lancu IDEA za mleko D3 od 250 ml.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mleko Dr Milk 2,8%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/mleko-uht-2-8-mlecne-masti-0-5-l-dr-milk",
+      "mera": "500 ml",
+      "cenaRSD": 79.99,
+      "napomena": "Za pakovanje od pola litra korišćena je redovna cena u lancu IDEA, bez privremene akcije.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mleko UHT K Plus I 2,8%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/mleko-uht-2-8-mlecne-masti-1-l-k-plus-i",
+      "mera": "1000 ml",
+      "cenaRSD": 99.99,
+      "napomena": "Za K Plus I od 1 l potvrđeno je 99,99 dinara. Posebna stavka sa oznakom K Plus bez „I“ košta 109,71 din.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Maslac Moja Kravica",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/maslac-moja-kravica-10-g",
+      "mera": "10 g",
+      "cenaRSD": 37.99,
+      "napomena": "Izvor za IDEA navodi cenu pojedinačnog pakovanja od 10 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Maslac K Plus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/maslac-125-g-k-plus",
+      "mera": "125 g",
+      "cenaRSD": 209.99,
+      "napomena": "Cena za pakovanje od 125 g u lancu IDEA važi u pregledu od 14. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Niskomasni sveži sir Olympus 2%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-sitan-svez-2-180-g-olympus",
+      "mera": "180 g",
+      "cenaRSD": 279.99,
+      "napomena": "Pregled od 14. decembra navodi niskomasni sveži sir sa 2% mlečne masti u pakovanju od 180 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Sitni sir Dr Milk",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-sitan-400-g-dr-milk",
+      "mera": "400 g",
+      "cenaRSD": 249.99,
+      "napomena": "Obračun koristi redovnu cenu za čašu od 400 g, bez privremene akcije.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Kraljevački sitni sir UMK",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-sitan-kraljevacki-500-g",
+      "mera": "500 g",
+      "cenaRSD": 229.99,
+      "napomena": "Za pakovanje od 500 g u pregledu od 14. decembra zabeležena je cena od 229,99 dinara.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jaja M klase K Plus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/jaja-a-klasa-m-grupa-61-k-plus",
+      "mera": "6 kom",
+      "cenaRSD": 109.99,
+      "napomena": "Pregled cenovnika za 14. decembar potvrđuje 109,99 dinara za šest jaja klase M.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jaja M klase Vin Farm",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/jaja-kokosija-klasa-m-vin-farm-101",
+      "mera": "10 kom",
+      "cenaRSD": 189.99,
+      "napomena": "Za deset jaja klase M uzeta je cena za IDEA, koja se razlikuje od najniže cene u poređenju.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jogurt K Plus 2,8%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/jogurt-2-8-mlecne-masti-180-g-k-plus",
+      "mera": "180 g",
+      "cenaRSD": 26.99,
+      "napomena": "Redovna cena iz pregleda za IDEA odnosi se na pakovanje od 180 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jogurt Granice 2,8%",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/jogurt-2-8-mlecne-masti-flasa-granice-500-g",
+      "mera": "500 g",
+      "cenaRSD": 86.99,
+      "napomena": "Redovna cena iz pregleda za IDEA odnosi se na flašu od 500 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Topljeni čedar President u listićima",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-cheddar-listici-150-g-president",
+      "mera": "150 g",
+      "cenaRSD": 249.99,
+      "napomena": "Koristi se redovna cena za listiće od 150 g. Privremeni popust na 199,99 dinara nije uračunat.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mocarela Deliso",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-mozzarela-125-g-deliso",
+      "mera": "125 g",
+      "cenaRSD": 169.99,
+      "napomena": "Cena za 125 g potvrđena je u pregledu za IDEA od 14. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Feta Dodoni",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-feta-150-g-dodoni",
+      "mera": "150 g",
+      "cenaRSD": 869.99,
+      "napomena": "Pregled redovnih cena od 14. decembra potvrđuje 869,99 dinara za 150 g fete Dodoni.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Feta Epiros",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-feta-180-g-vakuum-epiros",
+      "mera": "180 g",
+      "cenaRSD": 549.99,
+      "napomena": "Cenovnik za 14. decembar navodi pakovanje od 180 g u lancu IDEA.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Feta Olympus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-feta-200-g-olympus",
+      "mera": "200 g",
+      "cenaRSD": 684.99,
+      "napomena": "Pregled ažuriran 14. decembra navodi 684,99 dinara u lancu IDEA za 200 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Burata Zanetti",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-burrata-150-g-zanetti",
+      "mera": "150 g",
+      "cenaRSD": 649.99,
+      "napomena": "Redovna cena za 150 g u pregledu za IDEA je 649,99 dinara.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Burata Gramina",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sir-gramina-burrata-200-g",
+      "mera": "200 g",
+      "cenaRSD": 619.99,
+      "napomena": "Pregled cena od 14. decembra beleži sniženje redovne cene na 619,99 dinara za pakovanje od 200 g.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Dr. Schär špagete bez glutena",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/spagete-bez-glutena-250-g-dr-schar",
+      "mera": "250 g",
+      "cenaRSD": 306,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Danubius špagete",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/testenina-spagete-danubius-400-g",
+      "mera": "400 g",
+      "cenaRSD": 80.73,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla špagete br. 5",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/testenina-spagete-n5-barilla-500-g",
+      "mera": "500 g",
+      "cenaRSD": 209.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Lučar organski basmati pirinač",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pirinac-basmati-organik-250-g-lucar",
+      "mera": "250 g",
+      "cenaRSD": 260.97,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "K Plus pirinač dugog zrna",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pirinac-k-plus-dugo-zrno-500-g",
+      "mera": "500 g",
+      "cenaRSD": 84.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "ABC pirinač dugog zrna",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pirinac-dugo-zrno-500-g-abc",
+      "mera": "500 g",
+      "cenaRSD": 194.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Naše zrno prezle",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/prezle-nase-zrno-200-g",
+      "mera": "200 g",
+      "cenaRSD": 54.93,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "K Plus brašno T-400",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/brasno-t400-meko-1-kg-k-plus",
+      "mera": "1000 g",
+      "cenaRSD": 54.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Danubius meko brašno T-400",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/brasno-t400-meko-1-kg-danubius",
+      "mera": "1000 g",
+      "cenaRSD": 83.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla kore za lazanje bez jaja",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/lazanje-bez-jaja-barilla-250-g",
+      "mera": "250 g",
+      "cenaRSD": 299.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla kore za lazanje sa jajima",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/lasagne-egg-barilla-500-g",
+      "mera": "500 g",
+      "cenaRSD": 529.99,
+      "napomena": "Kore sa jajima od 500 g. Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Organico pirinčane pene bez glutena",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pene-org-od-pirinca-bg-250-g-organico",
+      "mera": "250 g",
+      "cenaRSD": 489.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Danubius penne rigate durum",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/testenina-penne-rigate-durum-danubius-400-g",
+      "mera": "400 g",
+      "cenaRSD": 113.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla Penne Rigate",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/makarona-pene-rigate-barilla-500-g",
+      "mera": "500 g",
+      "cenaRSD": 209.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Riso Gallo pirinač za rižoto",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pirinac-risotti-500-g-riso-gallo",
+      "mera": "500 g",
+      "cenaRSD": 412.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Lučar bela kinoa",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kinoa-bela-100-g-lucar",
+      "mera": "100 g",
+      "cenaRSD": 137.99,
+      "napomena": "Redovna cena 137,99 RSD. Do 20. 12. 2026. navedena je akcija od 109,99 RSD. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Lučar bela kinoa",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kinoa-bela-250-g-lucar",
+      "mera": "250 g",
+      "cenaRSD": 349.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Organico heljdini fusili bez glutena",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/testenina-organska-bez-glutena-heljda-fusilli-250-g",
+      "mera": "250 g",
+      "cenaRSD": 410.02,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Danubius fusili durum",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/testenina-durum-fusilli-danubius-400-g",
+      "mera": "400 g",
+      "cenaRSD": 105.39,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla Fusilli",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/makarona-fusilli-barilla-500-g",
+      "mera": "500 g",
+      "cenaRSD": 209.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Bio Špajz crveno sočivo",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/socivo-organsko-crveno-biospajz-200-g",
+      "mera": "200 g",
+      "cenaRSD": 289.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Garden Good crveno sočivo",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/socivo-crveno-500-g-gg",
+      "mera": "500 g",
+      "cenaRSD": 189.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Bio Špajz kuskus",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kus-kus-bio-organic-200-g-bio-spajz",
+      "mera": "200 g",
+      "cenaRSD": 279.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Olga sirove semenke bundeve",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/golica-sirova-50-g-olga",
+      "mera": "50 g",
+      "cenaRSD": 99.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jumbo sirova golica",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/bundevska-golica-sirova-100-g-jumbo",
+      "mera": "100 g",
+      "cenaRSD": 249.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Zrno kore za pitu i baklavu",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kore-za-pitu-i-baklavu-450-g-zrno",
+      "mera": "450 g",
+      "cenaRSD": 187.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "K Plus kore za pitu i gibanicu",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kore-za-pitu-i-gibanicu-500-g-k-plus",
+      "mera": "500 g",
+      "cenaRSD": 89.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mlinar zemička (60 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/zemicka-60-g",
+      "mera": "1 kom",
+      "cenaRSD": 34.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Roberto zemičke sa susamom (300 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/zemicke-maxi-hamburger-susam-roberto-300-g-41",
+      "mera": "4 kom",
+      "cenaRSD": 299.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mini baget Demi",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/baget-mini-110-g-demi",
+      "mera": "110 g",
+      "cenaRSD": 54.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Klas Srpski ekstra beli rezani hleb",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/srpski-extra-beli-rezani-hleb-klas-500-g",
+      "mera": "500 g",
+      "cenaRSD": 94.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mazza njoke od krompira",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/njoke-od-krompira-mazza-500-g",
+      "mera": "500 g",
+      "cenaRSD": 319.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tortilla Mexicana Grandissima (370 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/tortilja-pip-mexicana-grandissima-61-370-g",
+      "mera": "6 kom",
+      "cenaRSD": 299.99,
+      "napomena": "Šest tortilja u pakovanju od 370 g. Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tortilla Mexicana (320 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/tortilja-mexicana-320-g-20-cm-8-kom",
+      "mera": "8 kom",
+      "cenaRSD": 269.99,
+      "napomena": "Osam tortilja prečnika 20 cm u pakovanju od 320 g. Pregled cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tvojih 5 minuta podloga za picu",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/podloga-za-pizzu-sveza-200-g-t5m",
+      "mera": "200 g",
+      "cenaRSD": 99.99,
+      "napomena": "Redovna cena iz pregleda cenovnika IDEA od 14. 12. 2026. Zalihe zavise od prodavnice.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tomatello pasirani paradajz",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pasirani-paradajz-tomatello-200-ml",
+      "mera": "200 ml",
+      "cenaRSD": 57.99,
+      "napomena": "Cena za pakovanje od 200 ml bez privremenog popusta na 37,99 RSD.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tomatello pasirani paradajz",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pasirani-paradajz-tomatello-500-ml",
+      "mera": "500 ml",
+      "cenaRSD": 89.1,
+      "napomena": "Redovna cena za 500 ml. Akcijska cena od 64,99 RSD važi do 20. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Tomatello pasirani paradajz",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pasirani-paradajz-tomatello-1-l",
+      "mera": "1000 ml",
+      "cenaRSD": 161.1,
+      "napomena": "Cena za litarsko pakovanje u pregledu za IDEA.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Beli pasulj Bonduelle (400 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/pasulj-beli-400-g-bonduelle",
+      "mera": "pakovanje",
+      "cenaRSD": 289.99,
+      "procenjenoOceđenoG": 240,
+      "napomena": "Cena konzerve belog pasulja od 400 g odnosi se na neto masu pre ceđenja.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Kiseli krastavci K Plus (670 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/krastavci-670-g-k-plus",
+      "mera": "pakovanje",
+      "cenaRSD": 187.99,
+      "procenjenoOceđenoG": 350,
+      "napomena": "Za teglu od 670 g uzeta je cena posle promene 9. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Polimark fini senf",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/senf-fini-kesa-45-g-polimark",
+      "mera": "45 g",
+      "cenaRSD": 59.99,
+      "napomena": "Senf u kesici od 45 g. Namirnica iz ostave.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Polimark fini senf",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/polimark-senf-fini-casica-100-g",
+      "mera": "100 g",
+      "cenaRSD": 99.99,
+      "napomena": "Fini senf u čašici od 100 g. Cena je potvrđena i u ponudi IDEA Market na Woltu.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Kukuruz Bonduelle (170 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kukuruz-secerac-170-g-bonduelle",
+      "mera": "pakovanje",
+      "cenaRSD": 194.99,
+      "procenjenoOceđenoG": 140,
+      "napomena": "Redovna cena za 170 g. Akcijska cena od 159,99 RSD važi do 20. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Kukuruz Bonduelle (340 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kukuruz-secerac-340-g-bonduelle",
+      "mera": "pakovanje",
+      "cenaRSD": 309.99,
+      "procenjenoOceđenoG": 285,
+      "napomena": "Redovna cena za 340 g. Akcijska cena od 229,99 RSD važi do 20. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Leblebije Globus (300 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/leblebija-300-g-globus",
+      "mera": "pakovanje",
+      "cenaRSD": 219.99,
+      "procenjenoOceđenoG": 265,
+      "napomena": "Cena za 300 g u pregledu za IDEA. Proveri oceđenu masu na deklaraciji.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Eva tuna u svom soku (160 g)",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/tuna-u-sopstvenom-soku-eva-160-g-pod",
+      "mera": "pakovanje",
+      "cenaRSD": 446.46,
+      "procenjenoOceđenoG": 112,
+      "napomena": "Cena za konzervu od 160 g u sopstvenom soku. Potvrđena je i na portalu MojaKorpa.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Heinz soja sos",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sos-soja-heinz-150-ml",
+      "mera": "150 ml",
+      "cenaRSD": 739.99,
+      "napomena": "Redovna cena za 150 ml. Akcijska cena od 650,99 RSD važi do 15. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Lien Ying kokosovo mleko",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/mleko-kokosovo-90-200-ml-lien-ying",
+      "mera": "200 ml",
+      "cenaRSD": 396,
+      "napomena": "Kokosovo mleko Lien Ying sa 90% kokosa u pakovanju od 200 ml.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Sanaterra organsko kokosovo mleko",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/kokosovo-mleko-sanaterra-organsko-17-400-ml",
+      "mera": "400 ml",
+      "cenaRSD": 519.99,
+      "napomena": "Organsko kokosovo mleko sa 17% masti, pakovanje od 400 ml.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Barilla Pesto Genovese",
+      "osnova": "u korpi",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sos-pesto-genovese-barilla-190-g",
+      "mera": "190 g",
+      "cenaRSD": 469.99,
+      "napomena": "Cena za teglu od 190 g u pregledu za IDEA.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "So Solana",
+      "osnova": "iz ostave",
+      "kanal": "jeftinko.rs · IDEA",
+      "izvor": "https://jeftinko.rs/proizvod/1750-so-kuhinjska-kutija-1kg",
+      "mera": "1000 g",
+      "cenaRSD": 77.99,
+      "napomena": "Redovna cena kuhinjske soli u kutiji od 1 kg. Proverena na portalima Jeftinko i Akcijomer.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Mleveni crni biber Aleva",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/biber-crni-mleveni-aleva-10-g",
+      "mera": "10 g",
+      "cenaRSD": 57.99,
+      "napomena": "Redovna cena za 10 g. Akcijska cena od 47,99 RSD važi do 20. decembra.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Ulje Dijamant",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/ulje-dijamant-pvc-1-l",
+      "mera": "1000 ml",
+      "cenaRSD": 199.99,
+      "napomena": "Cena za litarsko pakovanje suncokretovog ulja.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Maslinovo ulje K Plus",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/ulje-maslinovo-ev-1-l-k-plus",
+      "mera": "1000 ml",
+      "cenaRSD": 959.99,
+      "napomena": "Cena za litar ekstra devičanskog maslinovog ulja K Plus.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Kari Aleva",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/zacin-kari-25-g-aleva",
+      "mera": "25 g",
+      "cenaRSD": 88.99,
+      "napomena": "Redovna cena za 25 g. Popust na 64,99 RSD nije uključen u procenu.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Ruzmarin Minute",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/ruzmarin-20-g-minute",
+      "mera": "20 g",
+      "cenaRSD": 99.99,
+      "napomena": "Cena od 14. decembra za 20 g. Istu cenu prikazuje IDEA Market Bulevar u Novom Sadu na Woltu.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Slatka mlevena paprika Aleva",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/paprika-slatka-zacinska-aleva-50-g",
+      "mera": "50 g",
+      "cenaRSD": 174.84,
+      "napomena": "Cena za 50 g slatke začinske paprike. Potvrđena je i u ponudi IDEA Market na Woltu.",
+      "potvrdaZaliha": false
+    },
+    {
+      "artikal": "Jabukovo sirće Nectar",
+      "osnova": "iz ostave",
+      "kanal": "Pijace.com · IDEA",
+      "izvor": "https://pijace.com/cene-u-marketima/proizvod/sirce-jabukovo-500-ml-pet-nectar",
+      "mera": "500 ml",
+      "cenaRSD": 164.99,
+      "napomena": "Redovna cena za 500 ml. Privremeni popust na 119,99 RSD nije uključen u procenu.",
+      "potvrdaZaliha": false
+    }
+  ],
+  "dodatniArtikli": {
+    "exJabuka": {
+      "name": "Jabuka zlatni delišes, komad",
+      "unit": "g",
+      "amount": 160,
+      "price": 24.0,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/jabuka-zlatni-delises-voce",
+      "source": "Pijace.com · IDEA",
+      "kg": 149.99
+    },
+    "exBanana": {
+      "name": "Banana, komad",
+      "unit": "g",
+      "amount": 180,
+      "price": 39.6,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/banana-voce",
+      "source": "Pijace.com · IDEA",
+      "kg": 219.99
+    },
+    "exKruska": {
+      "name": "Kruška, komad",
+      "unit": "g",
+      "amount": 160,
+      "price": 38.4,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/kruska",
+      "source": "Pijace.com · IDEA",
+      "kg": 239.99
+    },
+    "exPomorandza": {
+      "name": "Pomorandža, komad",
+      "unit": "g",
+      "amount": 200,
+      "price": 34.0,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/pomorandza-voce",
+      "source": "Pijace.com · IDEA",
+      "kg": 169.99
+    },
+    "exMandarina": {
+      "name": "Mandarina, komad",
+      "unit": "g",
+      "amount": 90,
+      "price": 15.3,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/mandarina",
+      "source": "Pijace.com · IDEA",
+      "kg": 169.99
+    },
+    "exKivi": {
+      "name": "Kivi, komad",
+      "unit": "g",
+      "amount": 90,
+      "price": 18.0,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/kivi-voce",
+      "source": "Pijace.com · IDEA",
+      "kg": 199.99
+    },
+    "exNar": {
+      "name": "Nar",
+      "unit": "kom",
+      "amount": 1,
+      "price": 89.99,
+      "allergens": [],
+      "group": "Voće",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/nar-komad-voce",
+      "source": "Pijace.com · IDEA"
+    },
+    "exSecer": {
+      "name": "Kristal šećer Sunoko",
+      "unit": "g",
+      "amount": 1000,
+      "price": 99.99,
+      "allergens": [],
+      "group": "Začini i dodaci za kolače",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/secer-kristal-1-kg-sunoko",
+      "source": "Pijace.com · IDEA"
+    },
+    "exCimet": {
+      "name": "Mleveni cimet Aleva",
+      "unit": "g",
+      "amount": 5,
+      "price": 31.99,
+      "allergens": [
+        "Celer",
+        "Slačica"
+      ],
+      "group": "Začini i dodaci za kolače",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/zacin-cimet-mleveni-aleva-5-g",
+      "source": "Pijace.com · IDEA",
+      "traces": [
+        "Celer",
+        "Slačica"
+      ]
+    },
+    "exKakao": {
+      "name": "Kakao prah Dr. Oetker",
+      "unit": "g",
+      "amount": 80,
+      "price": 399.99,
+      "allergens": [],
+      "group": "Začini i dodaci za kolače",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/kakao-dr-oetker-prah-80-g",
+      "source": "Pijace.com · IDEA"
+    },
+    "exPrasak": {
+      "name": "Prašak za pecivo Dr. Oetker",
+      "unit": "g",
+      "amount": 12,
+      "price": 27.99,
+      "allergens": [],
+      "group": "Začini i dodaci za kolače",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/prasak-za-pecivo-12-g-dr-oetker",
+      "source": "Pijace.com · IDEA"
+    },
+    "exPalenta": {
+      "name": "Palenta bez glutena IN Premium",
+      "unit": "g",
+      "amount": 500,
+      "price": 244.99,
+      "allergens": [],
+      "group": "Brašno, žitarice i testenina",
+      "url": "https://pijace.com/cene-u-marketima/proizvod/palenta-bezglutena-500-g-in",
+      "source": "Pijace.com · IDEA"
+    },
+    "guGambori": {
+      "name": "Očišćeni gambori Frikom",
+      "unit": "g",
+      "amount": 250,
+      "price": 929.99,
+      "allergens": [
+        "Rakovi",
+        "Mekušci",
+        "Riba",
+        "Sulfiti"
+      ],
+      "group": "Meso i riba",
+      "url": "https://cenoteka.rs/p/gambori-frikom-ocisceni-250g/",
+      "source": "Cenoteka · IDEA · pakovanje od 250 g"
+    },
+    "guCokolada": {
+      "name": "Štark Menaž čokolada za kuvanje",
+      "unit": "g",
+      "amount": 200,
+      "price": 389.99,
+      "allergens": [
+        "Soja",
+        "Kikiriki",
+        "Orašasti plodovi",
+        "Gluten",
+        "Mleko",
+        "Jaja",
+        "Celer",
+        "Slačica",
+        "Susam"
+      ],
+      "group": "Sastojci za kolače",
+      "url": "https://cenoteka.rs/p/cokolada-stark-menaz-za-kuvanje-200g/",
+      "source": "Cenoteka · IDEA · tabla od 200 g"
+    },
+    "slZito": {
+      "name": "Pšenica belija Ukusi moga kraja",
+      "unit": "g",
+      "amount": 500,
+      "price": 99.99,
+      "group": "Testenine, žitarice i mahunarke",
+      "url": "https://wolt.com/sr/srb/novi_sad/venue/idea-market-sajam/items/namirnice-za-pripremu-jela-48",
+      "source": "IDEA Market Sajam · Wolt, redovna cena",
+      "allergens": [
+        "Gluten"
+      ]
+    },
+    "slOrah": {
+      "name": "Orah u jezgru",
+      "unit": "g",
+      "amount": 500,
+      "price": 549.99,
+      "group": "Orašasti plodovi i semenke",
+      "url": "https://wolt.com/sr/srb/novi_sad/venue/idea-market-sajam/items/suvo-voce-21",
+      "source": "IDEA Market Sajam · Wolt, redovna cena",
+      "allergens": [
+        "Orašasti plodovi"
+      ]
+    },
+    "slKvasac": {
+      "name": "Suvi kvasac C",
+      "unit": "g",
+      "amount": 10,
+      "price": 27.72,
+      "group": "Začini i dodaci za kolače",
+      "url": "https://cenoteka.rs/p/suvi-kvasac-c-10g/",
+      "source": "Cenoteka · IDEA",
+      "allergens": []
+    },
+    "slBut": {
+      "name": "Svinjski but bez kosti",
+      "unit": "g",
+      "amount": 1000,
+      "price": 659.99,
+      "group": "Meso i riba",
+      "url": "https://cenoteka.rs/svinjsko-meso/",
+      "source": "Cenoteka · IDEA, obračun za kilogram",
+      "allergens": [],
+      "kg": 659.99
+    },
+    "slKupus": {
+      "name": "Kiseli kupus Ukusi moga kraja, glavica oko 2 kg",
+      "unit": "g",
+      "amount": 2000,
+      "price": 399.98,
+      "group": "Voće i povrće",
+      "url": "https://wolt.com/sr/srb/novi_sad/venue/idea-market-bulevar/items/povrce-20",
+      "source": "IDEA Market Bulevar · Wolt, 199,99 RSD/kg",
+      "allergens": [
+        "Sulfiti"
+      ],
+      "kg": 199.99,
+      "traces": [
+        "Sulfiti"
+      ]
+    }
+  },
+  "dodatneNapomene": [
+    "Dodatni artikli dopunjuju osnovni spisak za salate, voće, kolače i posebne prilike. Kao izvori služe i pregledi cena po prodavnicama i ponude IDEA Marketa na Woltu. Cena sa Wolta može da odstupa od cene u IDEA Online prodavnici.",
+    "Polje price prikazuje iznos u RSD za navedenu meru. Ako postoji polje kg, to je cena po kilogramu, a amount je procenjena masa komada u gramima. Za obračun tada koristimo cenu po kilogramu i ukupnu masu."
+  ],
+  "dodatniIzvori": {
+    "Nedeljni dodaci": [
+      {
+        "title": "Jabuka zlatni delišes, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/jabuka-zlatni-delises-voce"
+      },
+      {
+        "title": "Banana, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/banana-voce"
+      },
+      {
+        "title": "Kruška, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/kruska"
+      },
+      {
+        "title": "Pomorandža, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/pomorandza-voce"
+      },
+      {
+        "title": "Mandarina, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/mandarina"
+      },
+      {
+        "title": "Kivi, komad · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/kivi-voce"
+      },
+      {
+        "title": "Nar · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/nar-komad-voce"
+      },
+      {
+        "title": "Kristal šećer Sunoko · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/secer-kristal-1-kg-sunoko"
+      },
+      {
+        "title": "Mleveni cimet Aleva · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/zacin-cimet-mleveni-aleva-5-g"
+      },
+      {
+        "title": "Kakao prah Dr. Oetker · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/kakao-dr-oetker-prah-80-g"
+      },
+      {
+        "title": "Prašak za pecivo Dr. Oetker · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/prasak-za-pecivo-12-g-dr-oetker"
+      },
+      {
+        "title": "Palenta bez glutena IN Premium · Pijace.com · IDEA",
+        "url": "https://pijace.com/cene-u-marketima/proizvod/palenta-bezglutena-500-g-in"
+      },
+      {
+        "title": "Aleva · Mleveni cimet i mogući tragovi alergena",
+        "url": "https://aleva.rs/monozacini/cimet-mleveni/"
+      },
+      {
+        "title": "Dr. Oetker · Sastav praška za pecivo",
+        "url": "https://www.oetker.rs/proizvodi/p/prasak-za-pecivo"
+      },
+      {
+        "title": "Dr. Oetker · Sastav kakao praha",
+        "url": "https://www.oetker.rs/proizvodi/p/kakao-80g"
+      },
+      {
+        "title": "Palenta · Oznaka artikla 8606107907260 u ponudi IDEA",
+        "url": "https://cenogram.rs/p/8606107907260-in-palenta-bezglutena-500gr-in"
+      },
+      {
+        "title": "Palenta · Sastav i uputstvo za pripremu proizvoda 8606107907260",
+        "url": "https://www.dm.rs/p/d/2702914/aleksandrija-premium-palenta-od-prosa-pirinca-i-kukuruza"
+      },
+      {
+        "title": "FoodSafety.gov · Pranje, hlađenje i bezbedno čuvanje hrane",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      },
+      {
+        "title": "Food Standards Agency · Hlađenje, zamrzavanje i odmrzavanje",
+        "url": "https://www.food.gov.uk/safety-hygiene/chilling"
+      }
+    ],
+    "Stižu gosti": [
+      {
+        "title": "Očišćeni gambori Frikom · Cenoteka · IDEA · pakovanje od 250 g",
+        "url": "https://cenoteka.rs/p/gambori-frikom-ocisceni-250g/"
+      },
+      {
+        "title": "Štark Menaž čokolada za kuvanje · Cenoteka · IDEA · tabla od 200 g",
+        "url": "https://cenoteka.rs/p/cokolada-stark-menaz-za-kuvanje-200g/"
+      },
+      {
+        "title": "Frikom · Priprema očišćenih gambora",
+        "url": "https://www.frikom.rs/rs/smrznuta-hrana/riba/morski-plodovi-i-lignje/gambori"
+      },
+      {
+        "title": "Štark · Menaž 200 g, sastav i alergeni",
+        "url": "https://starkshop.rs/menaz-200g.html"
+      },
+      {
+        "title": "FoodSafety.gov · Unutrašnje temperature za pripremu mesa i ribe",
+        "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      },
+      {
+        "title": "Food Standards Agency · Hlađenje i čuvanje pirinča",
+        "url": "https://www.food.gov.uk/print/pdf/node/4286#page=2"
+      }
+    ],
+    "Slavski jelovnik": [
+      {
+        "title": "Manastir Lepavina · Krsna slava",
+        "url": "https://www.manastir-lepavina.org/vijest.php?id=1037"
+      },
+      {
+        "title": "Redosled posluženja i klasični predlozi za slavu",
+        "url": "https://kokamar.rs/blog/slavska-trpeza-sta-se-sprema-i-kojim-redom/"
+      },
+      {
+        "title": "Posna i mrsna trpeza · predlozi jela",
+        "url": "https://www.palilula.info/vesti/drustvo/porodica/slavska-trpeza-ideje-za-posnu-i-mrsnu-slavu/"
+      },
+      {
+        "title": "Recepti.com · Slavski kolač",
+        "url": "https://www.recepti.com/kuvar/pite-i-testa/49732-slavski-kolac"
+      },
+      {
+        "title": "Recepti.com · Slavsko žito",
+        "url": "https://recepti.com/kuvar/kolaci/59221-slavsko-zito"
+      },
+      {
+        "title": "Recepti.com · Posna sarma sa orasima",
+        "url": "https://www.recepti.com/kuvar/glavna-jela/63052-posna-sarma-sa-orasima"
+      },
+      {
+        "title": "Recepti.com · Sarma od kiselog kupusa",
+        "url": "https://recepti.com/kuvar/glavna-jela/59806-sarma"
+      },
+      {
+        "title": "Recepti.com · Prebranac",
+        "url": "https://recepti.com/kuvar/glavna-jela/201-pasulj-prebranac"
+      },
+      {
+        "title": "Recepti.com · Posna baklava",
+        "url": "https://recepti.com/kuvar/kolaci/5194-posna-baklava"
+      },
+      {
+        "title": "FoodSafety.gov · Temperature u sredini gotovog jela",
+        "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      }
+    ],
+    "Kalendar za 2026, 2027. i 2028. godinu": [
+      {
+        "title": "Srpska pravoslavna crkva • Hrišćanski post",
+        "url": "https://spc.rs/hriscanski-post-2/"
+      },
+      {
+        "title": "Eparhija šumadijska • Pravila posta, razrešenja i trapave sedmice",
+        "url": "https://www.eparhija-sumadijska.org.rs/index.php/%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0/2119-hriscanski-post"
+      },
+      {
+        "title": "Svetosavlje.org • Pravoslavni kalendar i pravilo posta za 2026. godinu",
+        "url": "https://www.svetosavlje.org/wp-content/uploads/2025/04/Kalendar_2026.pdf"
+      },
+      {
+        "title": "Svetosavlje.org • Pravoslavni kalendar i pravilo posta za 2027. godinu",
+        "url": "https://www.svetosavlje.org/wp-content/uploads/2025/04/Kalendar_2027.pdf"
+      },
+      {
+        "title": "Svetosavlje.org • Pravoslavni kalendar i pravilo posta za 2028. godinu",
+        "url": "https://www.svetosavlje.org/wp-content/uploads/2025/04/Kalendar_2028.pdf"
+      },
+      {
+        "title": "Srpska pravoslavna crkva • Lazareva subota i Vrbica",
+        "url": "https://www.spc.rs/sr/news/kalendar/-/13741.lazareva-subota-%E2%80%93-vrbica.html"
+      },
+      {
+        "title": "Arhiv Vojvodine • Krsne slave u Sremu",
+        "url": "https://arhivvojvodine.org.rs/wp-content/uploads/2023/10/RS_krsne-slave-u-sremu_compress.pdf"
+      },
+      {
+        "title": "Crkveni.rs • Narodni nazivi krsnih slava",
+        "url": "https://crkveni.rs/slave/"
+      }
+    ]
+  }
+}
